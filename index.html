@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruturas Condicionais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CARD DO TÍTULO + MENU -->
+    <header class="card header-card">
+        <h1>Aplique a condição que preferir</h1>
+        <nav class="navbar">
+            <a href="#bonus">Bônus Salarial</a>
+            <a href="#frete">Frete Grátis</a>
+            <a href="#combustivel">Desconto em Combustível</a>
+            <a href="#taxa">Taxa de Serviço</a>
+            <a href="#multa">Multa por Atraso</a>
+            <a href="#cashback">Compra com Cashback</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CARD BÔNUS -->
+        <section id="bonus" class="card">
+            <h2>Bônus Salarial</h2>
+            <p>Calcula um bônus para o funcionário de acordo com o salário.</p>
+             <input type="Salario" id="preco" placeholder="Preço">
+    <button onclick="reajustar()"> Calcular Salario </button>
+
+    <p id="Salario"></p>
+    <script src="script.js"></script>
+        </section>
+
+        <!-- CARD FRETE -->
+        <section id="frete" class="card">
+            <h2>Frete Grátis</h2>
+            <p>Verifica se o cliente tem direito a frete grátis.</p>
+            <input type="number" id="valorCompra" placeholder="Valor da compra">
+            <button onclick="calcularFrete()">Calcular!</button>
+            <p id="resultado2"></p>
+        </div>
+        </section>
+        <!-- CARD COMBUSTÍVEL -->
+        <section id="combustivel" class="card">
+            <h2>Desconto em Combustível</h2>
+            <p>Aplica desconto conforme o tipo e quantidade de combustível.</p>
+              <input type="number" id="valorAbastecido" placeholder="Valor abastecido">
+            <button onclick="calcularDesconto()">Calcular!</button>
+            <p id="resultado3"></p>
+        </section>
+
+        <!-- CARD TAXA -->
+        <section id="taxa" class="card">
+            <h2>Taxa de Serviço</h2>
+            <p>Adiciona taxa de serviço de acordo com o valor da conta.</p>
+               <input type="number" id="valorConta" placeholder="Valor da conta">
+            <button onclick="calcularTaxa()">Calcular!</button>
+            <p id="resultado4"></p>
+     
+        </section>
+
+        <!-- CARD MULTA -->
+        <section id="multa" class="card">
+            <h2>Multa por Atraso</h2>
+            <p>Calcula multa para pagamentos em atraso.</p>
+             <input type="number" id="mensalidade" placeholder="Valor da mensalidade">
+            <input type="number" id="diasAtraso" placeholder="Dias de atraso">
+            <button onclick="calcularMulta()">Calcular!</button>
+            <p id="resultado5"></p>
+        </section>
+
+        <!-- CARD CASHBACK -->
+        <section id="cashback" class="card">
+            <h2>Compra com Cashback</h2>
+            <p>Retorna parte do valor da compra como cashback.</p>
+            <input type="number" id="valorCompraCashback" placeholder="Valor da compra">
+            <button onclick="calcularCashback()">Calcular!</button>
+            <p id="resultado6"></p>
+        </section>
+
+    </main>
+
+</body>
+</html>

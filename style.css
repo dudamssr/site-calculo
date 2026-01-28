@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #C68FB7;
+    padding: 20px;
+}
+
+/* ESTILO PADRÃO DOS CARDS */
+.card {
+    background-color: #DDB2D1;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #F4D9EC;
+}
+
+/* CARD DO TOPO */
+.header-card {
+    text-align: center;
+}
+
+/* MENU */
+.navbar {
+    margin-top: 15px;
+}
+
+.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #F4D9EC;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* deixa o card do topo ocupando tudo */
+.header-card {
+    grid-column: 1 / -1;
+}
+
+h1 {
+    color: oldlace;
+}
+
+h2 {
+    color: white;
+}
